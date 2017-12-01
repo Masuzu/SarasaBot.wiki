@@ -1,6 +1,6 @@
 # Lua scripts
 
-By default, after joining a raid, Sarasa will perform regular attacks each turn until the raid is cleared or your party falls. Lua scripts are used by Sarasa to let you customize the combat behaviour.
+Lua scripts are used by Sarasa to let you customize the combat behaviour. By default, after joining a raid, Sarasa will use the main character's first skill then stop the battle and look for another raid to join.
 
 ## [Examples](https://github.com/Masuzu/ZooeyBot/tree/master/Scripts)
 
