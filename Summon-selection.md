@@ -12,3 +12,5 @@ The syntax is `(summon name)_(bless rank)`.
 ## Miscellaneous
 
 Make sure to set the parameter `RerollSummonWhenNoPreferredSummonWasFound` to true to force summon rerolling.
+
+To always force the selection of the first summon in the summon selection screen without having to scroll down, leave `PreferredSummons` blank or set an unexisting summon name (`PreferredSummons=foo_bar` for instance) **and** set `RerollSummonWhenNoPreferredSummonWasFound` to `false`.
