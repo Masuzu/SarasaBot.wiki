@@ -34,7 +34,7 @@ Open the configuration file `SarasaBot.ini` and update the 4 parameters `Consume
 **Make sure that when you save the configuration file `SarasaBot.ini`, it is encoded as UTF8. Some text editors such as Sublime and Notepad++ let you select the file encoding:**
 ![](https://i.imgur.com/bO0O3nv.png)
 
-# Setup 
+# Setup and first run
 
 Before your first run, all you need to do is edit the configuration file `SarasaBot.ini` and update some configuration parameters.
 
