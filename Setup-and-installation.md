@@ -36,8 +36,4 @@ Open the configuration file `SarasaBot.ini` and update the 4 parameters `Consume
 
 # Setup 
 
-Define the list of raids to filter and join. You can mix both English and Japanese: this will give you the best coverage. For instance:
-
-`RaidsToTrack=Lv100 ゼノ・コキュートス,Lvl 100 Xeno Cocytus,Lv100 シュヴァリエ・マグナ,Lvl 100 Luminiera Omega`
-
-A non exhaustive list of raid names can be found [here](https://github.com/Masuzu/SarasaBot/blob/master/raid_list.txt). All the raid names are **case-sensitive** and have to match exactly.
+Define the list of raids to filter and join. Please refer to the [Raid selection](https://github.com/Masuzu/SarasaBot/wiki/Raid-selection) documentation for more details.
