@@ -1,5 +1,7 @@
 [Prerequisites](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#prerequisites)
 
+[Installation](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#installation)
+
 [Setup and first run](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#setup-and-first-run)
 
 # Prerequisites
@@ -15,6 +17,8 @@ After making sure that you satisfied the prerequisites, you will need to registe
 *Please note that using a full-screen Chrome window is not supported.*
 
 **Extract** the downloaded file and proceed as described below.
+
+# Installation
 
 ## Installing the SarasaBot Chrome Extension
 
