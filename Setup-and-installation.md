@@ -1,6 +1,6 @@
 # Prerequisites
 
-- a Twitter account (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account)
+- A Twitter account (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account)
 - Chrome browser version of the game: http://game.granbluefantasy.jp
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
 - Make sure to set your browser zoom to 100% and your Windows scaling to 100% as well ([Windows 7](https://imgur.com/OrxMvL0), [Windows 10](http://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)).
