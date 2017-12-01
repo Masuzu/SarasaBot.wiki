@@ -23,7 +23,7 @@ For people worried about the use of Chrome extensions, please [read this](https:
 
 ## Obtaining Twitter credentials for Sarasa Bot
 
-Sarasa Bot uses those credentials to be able to track raids in real time.
+Sarasa Bot uses these credentials to track raids in real time.
 
 To obtain yours, log in your Twitter account and navigate to https://apps.twitter.com/app/new to create a new Twitter app. Your newly created Twitter app will appear on the dashboard at https://apps.twitter.com/
 Select it and click on the `Keys and Access Tokens` tab. You should see something similar to this:
