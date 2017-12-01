@@ -25,7 +25,14 @@ For people worried about the use of Chrome extensions, please [read this](https:
 
 Sarasa Bot uses those credentials to be able to track raids in real time.
 
-https://apps.twitter.com/
+To obtain yours, log in your Twitter account and navigate to https://apps.twitter.com/app/new to create a new Twitter app. Your newly created Twitter app will appear on the dashboard at https://apps.twitter.com/
+Select it and click on the `Keys and Access Tokens` tab. You should see something similar to this:
+![](https://i.imgur.com/KZD8DxT.png)
+
+Open the configuration file `SarasaBot.ini` and update the 4 parameters `ConsumerKey`, `ConsumerSecret`, `AccessToken` and `AccessTokenSecret` by copying the ones of your Twitter app. You only need to do it once, phew!
+
+**Make sure that when you save the configuration file `SarasaBot.ini`, it is encoded as UTF8. Some text editors such as Sublime and Notepad++ let you select the file encoding:**
+![](https://i.imgur.com/bO0O3nv.png)
 
 # Setup 
 
@@ -34,6 +41,3 @@ Define the list of raids to filter and join. You can mix both English and Japane
 `RaidsToTrack=Lv100 ゼノ・コキュートス,Lvl 100 Xeno Cocytus,Lv100 シュヴァリエ・マグナ,Lvl 100 Luminiera Omega`
 
 A non exhaustive list of raid names can be found [here](https://github.com/Masuzu/SarasaBot/blob/master/raid_list.txt). All the raid names are **case-sensitive** and have to match exactly.
-
-Make sure that when you save the configuration file `SarasaBot.ini`, it is encoded as UTF8. Some text editors such as Sublime and Notepad++ let you select the file encoding:
-![](https://i.imgur.com/bO0O3nv.png)
