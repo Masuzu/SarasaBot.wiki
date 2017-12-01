@@ -1,3 +1,6 @@
+[Prerequisites](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#prerequisites)
+[Setup and first run](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#setup-and-first-run)
+
 # Prerequisites
 
 - A Twitter account (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account)
