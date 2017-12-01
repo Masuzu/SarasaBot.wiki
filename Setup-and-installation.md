@@ -1,4 +1,5 @@
 [Prerequisites](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#prerequisites)
+
 [Setup and first run](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#setup-and-first-run)
 
 # Prerequisites
