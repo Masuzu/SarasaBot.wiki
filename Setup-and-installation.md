@@ -21,6 +21,12 @@ Then click on the _Load unpacked extension_ button and select the folder `sarasa
 
 For people worried about the use of Chrome extensions, please [read this](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected).
 
+## Obtaining Twitter credentials for Sarasa Bot
+
+Sarasa Bot uses those credentials to be able to track raids in real time.
+
+https://apps.twitter.com/
+
 # Setup 
 
 Define the list of raids to filter and join. You can mix both English and Japanese: this will give you the best coverage. For instance:
