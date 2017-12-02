@@ -1,0 +1,17 @@
+Before your first run, all you need to do is edit the configuration file `SarasaBot.ini` and update some configuration parameters.
+
+1. Set the configuration parameter `Language` under the `General` section to `en` or `jp` to match the language setting you use for Granblue Fantasy.
+
+2. Define the list of raids to filter and join. Please refer to the [Raid selection](https://github.com/Masuzu/SarasaBot/wiki/Raid-selection) documentation for more details.
+
+3. Change the default preferred summons to use. If you use the Japanese version of the game, names have to be given in Japanese. More information about summon selection can be found [here](https://github.com/Masuzu/SarasaBot/wiki/Summon-selection)
+
+4. The default Lua script `Scripts/one_punch.lua` (defined by the parameter `LuaScript` under the `Combat` section) will:
+- have the main character cast the first skill
+- stop the battle and look for another raid to join
+
+5. Start `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
+
+6. Press F12 to display the Chrome DevTools window
+
+A comprehensive documentation about the Lua script features available for Sarasa Bot can be found [here](https://github.com/Masuzu/SarasaBot/wiki/Lua-scripts)
