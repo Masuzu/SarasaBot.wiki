@@ -11,6 +11,7 @@ Before you start Sarasa bot, you will need to edit the configuration file `Saras
 5.  **Make sure that there are no ongoing raids when you start Sarasa**. Run `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
 
 6. Press F12 to display the Chrome DevTools window. Make sure to select the Network tab as shown below:
+
 ![](https://i.imgur.com/DRCx90G.png)
 
 7. Start the Sarasa Bot extension:
