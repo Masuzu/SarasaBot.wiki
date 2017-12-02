@@ -24,4 +24,4 @@ Depending on whether your have the DevTools window docked at the bottom or on th
 
 May lady luck be with you!
 
-Final note: each time you run SarasaBot.exe, a text file `raid_list.txt` will be created/overwritten. It lists all the raids tracked during your farming session and the number of times a given raid was published.
+Final note: each time you run SarasaBot.exe, a text file `raid_list.txt` will be created/overwritten. It lists all the raids tracked during your farming session and the number of times a given raid was "published".
