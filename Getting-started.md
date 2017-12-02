@@ -6,9 +6,7 @@ Before you start Sarasa bot, you will need to edit the configuration file `Saras
 
 3. Change the default preferred summons to use. If you use the Japanese version of the game, names have to be given in Japanese. More information about summon selection can be found [here](https://github.com/Masuzu/SarasaBot/wiki/Summon-selection)
 
-4. The default Lua script `Scripts/one_punch.lua` (defined by the parameter `LuaScript` under the `Combat` section) will:
-- have the main character cast the first skill
-- stop the battle and look for another raid to join
+4. The default Lua script `Scripts/one_punch.lua` (defined by the parameter `LuaScript` under the `Combat` section) will: have the main character cast the first skill then stop the battle and look for another raid to join
 
 5.  **Make sure that there are no ongoing raids when you start Sarasa**. Run `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
 
