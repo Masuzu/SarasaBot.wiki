@@ -41,6 +41,10 @@ All the user-defined configuration parameters of Sarasa can be found in the conf
 Please make sure to encode your files using UTF8 as shown below (using Notepad++)
 ![](https://i.imgur.com/LQ9YCZw.png)
 
+## Invalid Twitter credentials
+
+Please double check that you copied the correct Twitter settings in the `Twitter` section of the `SarasaBot.ini` file. To do so, please refer to the [installation guide](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#obtaining-twitter-credentials-for-sarasa-bot). Then, make sure that you saved `SarasaBot.ini` using UTF8 (refer to the section right above ^).
+
 ## Sarasa keeps reloading the same page over and over!
 
 Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and the solution proposed in the end (modification of the Chrome search bar autocompletion settings).
