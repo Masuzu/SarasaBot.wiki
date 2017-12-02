@@ -1,4 +1,4 @@
-Before your first run, you will need to do is edit the configuration file `SarasaBot.ini` and update some configuration parameters. **Make sure that there are no ongoing raids when you start Sarasa**.
+Before you start Sarasa bot, you will need to edit the configuration file `SarasaBot.ini` and update some configuration parameters.
 
 1. Set the configuration parameter `Language` under the `General` section to `en` or `jp` to match the language setting you use for Granblue Fantasy.
 
@@ -10,7 +10,7 @@ Before your first run, you will need to do is edit the configuration file `Saras
 - have the main character cast the first skill
 - stop the battle and look for another raid to join
 
-5. Start `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
+5.  **Make sure that there are no ongoing raids when you start Sarasa**. Run `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
 
 6. Press F12 to display the Chrome DevTools window
 
