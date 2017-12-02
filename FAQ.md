@@ -12,7 +12,7 @@
 
 [How to make Sarasa use skills and summons during combat?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-to-make-sarasa-use-skills-and-summons-during-combat)
 
-[Sarasa is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa -is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
+[Sarasa is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
 [I am getting a lot of "No response received after an abnormally long time" messages](https://github.com/Masuzu/SarasaBot/wiki/FAQ#i-am-getting-a-lot-of-no-response-received-after-an-abnormally-long-time-messages)
 
