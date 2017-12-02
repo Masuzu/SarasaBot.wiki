@@ -14,6 +14,8 @@ Before you start Sarasa bot, you will need to edit the configuration file `Saras
 
 ![](https://i.imgur.com/DRCx90G.png)
 
+Depending on whether your have the DevTools window docked at the bottom or on the right side, set ChromeDevToolsWindowDockedOnTheRight to `false` (if docked at the bottom) or to `true` otherwise.
+
 7. Start the Sarasa Bot extension:
 
 ![](https://i.imgur.com/Es5Ks9X.png)
