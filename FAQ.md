@@ -26,7 +26,7 @@
 
 Press F1 to stop Sarasa. This defaut hotkey can be configured in the file `SarasaBot.ini` by overriding the parameter `ExitKeyCode`.
 
-Sarasa will stop automatically after `TimeLimitInSeconds` milliseconds are elapsed (if Sarasa is in a battle when the timer is triggered, Zooey will first complete the battle before stopping), or after `MaxNumSoulBerries` or `MaxNumSoulBalms` are consumed. Sarasa will also detect when the captcha screen appears and stop.
+Sarasa will stop automatically after `TimeLimitInSeconds` milliseconds are elapsed (if Sarasa is in a battle when the timer is triggered, Sarasa will first complete the battle before stopping), or after `MaxNumSoulBerries` or `MaxNumSoulBalms` are consumed. Sarasa will also detect when the captcha screen appears and stop.
 
 ## I get an unregistered user error message!
 
