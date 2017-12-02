@@ -16,6 +16,8 @@
 
 [I am getting a lot of "No response received after an abnormally long time" messages](https://github.com/Masuzu/SarasaBot/wiki/FAQ#i-am-getting-a-lot-of-no-response-received-after-an-abnormally-long-time-messages)
 
+[Sarasa is stuck at the party selection screen (low screen resolution)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
+
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
 [Why tampering with frame per seconds and other similar hacks can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-tampering-with-frame-per-seconds-and-other-similar-hacks-can-be-easily-detected)
