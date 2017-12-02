@@ -1,4 +1,4 @@
-Before your first run, all you need to do is edit the configuration file `SarasaBot.ini` and update some configuration parameters.
+Before your first run, you will need to do is edit the configuration file `SarasaBot.ini` and update some configuration parameters. **Make sure that there are no ongoing raids when you start Sarasa**.
 
 1. Set the configuration parameter `Language` under the `General` section to `en` or `jp` to match the language setting you use for Granblue Fantasy.
 
