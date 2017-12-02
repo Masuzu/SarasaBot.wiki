@@ -2,7 +2,7 @@
 
 [Installation](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#installation)
 
-[Setup and first run](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#setup-and-first-run)
+[Getting down to business: first run](https://github.com/Masuzu/SarasaBot/wiki/Getting-started)
 
 # Prerequisites
 
