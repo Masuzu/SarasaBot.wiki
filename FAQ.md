@@ -8,6 +8,8 @@
 
 [Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#using-non-ansi-characters-in-the-configuration-file-and-lua-scripts-cause-zooey-to-crash)
 
+[Invalid Twitter credentials](https://github.com/Masuzu/SarasaBot/wiki/FAQ#invalid-twitter-credentials)
+
 [Sarasa keeps reloading the same page over and over!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-keeps-reloading-the-same-page-over-and-over)
 
 [How to make Sarasa use skills and summons during combat?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-to-make-sarasa-use-skills-and-summons-during-combat)
@@ -43,7 +45,7 @@ Please make sure to encode your files using UTF8 as shown below (using Notepad++
 
 ## Invalid Twitter credentials
 
-Please double check that you copied the correct Twitter settings in the `Twitter` section of the `SarasaBot.ini` file. To do so, please refer to the [installation guide](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#obtaining-twitter-credentials-for-sarasa-bot). Then, make sure that you saved `SarasaBot.ini` using UTF8 (refer to the section right above ^).
+Please double check that you copied the correct Twitter credentials in the `Twitter` section of the `SarasaBot.ini` file. To do so, please refer to the [installation guide](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#obtaining-twitter-credentials-for-sarasa-bot). Then, make sure that you saved `SarasaBot.ini` using UTF8 (refer to the section right above ^).
 
 ## Sarasa keeps reloading the same page over and over!
 
