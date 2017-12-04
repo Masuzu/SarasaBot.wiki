@@ -47,6 +47,14 @@ Please make sure to encode your files using UTF8 as shown below (using Notepad++
 
 Please double check that you copied the correct Twitter credentials in the `Twitter` section of the `SarasaBot.ini` file. To do so, please refer to the [installation guide](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#obtaining-twitter-credentials-for-sarasa-bot). Then, make sure that you saved `SarasaBot.ini` using UTF8 (refer to the section right above ^).
 
+If you still get the same error message after switching to UTF8, consider using UTF8 encoding without BOM instead:
+![image](https://user-images.githubusercontent.com/5464705/33544704-1549cc68-d8dc-11e7-9cde-df54e3a15dbe.png)
+
+## Nothing happens after navigating to the quest menu!
+
+Please check your in-game scaling settings and Chrome browser zoom (it should be set to 100%).
+Refer to https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again for more details.
+
 ## Sarasa keeps reloading the same page over and over!
 
 Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and the solution proposed in the end (modification of the Chrome search bar autocompletion settings).
