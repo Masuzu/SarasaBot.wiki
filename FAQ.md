@@ -10,6 +10,8 @@
 
 [Invalid Twitter credentials](https://github.com/Masuzu/SarasaBot/wiki/FAQ#invalid-twitter-credentials)
 
+[Nothing happens after navigating to the quest menu!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#nothing-happens-after-navigating-to-the-quest-menu)
+
 [Sarasa keeps reloading the same page over and over!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-keeps-reloading-the-same-page-over-and-over)
 
 [How to make Sarasa use skills and summons during combat?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-to-make-sarasa-use-skills-and-summons-during-combat)
