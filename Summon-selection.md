@@ -14,3 +14,5 @@ The syntax is `(summon name)_(bless rank)`.
 Make sure to set the parameter `RerollSummonWhenNoPreferredSummonWasFound` to true to force summon rerolling.
 
 To always force the selection of the first summon in the summon selection screen without having to scroll down, leave `PreferredSummons` blank or set an unexisting summon name (`PreferredSummons=foo_bar` for instance) **and** set `RerollSummonWhenNoPreferredSummonWasFound` to `false`.
+
+If you use Viramate, you can somehow control the order in which the summons appear in your support summon list. More information [here](https://github.com/Masuzu/SarasaBot/issues/9).
