@@ -8,7 +8,7 @@ Before you start Sarasa bot, you will need to edit the configuration file `Saras
 
 4. The default Lua script `Scripts/one_punch.lua` (defined by the parameter `LuaScript` under the `Combat` section) will: have the main character cast the first skill then stop the battle and look for another raid to join. A comprehensive documentation about the Lua script features available for Sarasa Bot can be found [here](https://github.com/Masuzu/SarasaBot/wiki/Lua-scripts)
 
-5.  **Make sure that there are no ongoing raids when you start Sarasa**. Run `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
+5.  **Make sure that there is at least one raid that can be joined** before you start Sarasa, which means: strictly less than 5 unclaimed raids and stricly less than 3 ongoing raids. Run `SarasaBot.exe`. You will start seeing raid codes listed in the console after a short while, green ones being potential raids to join.
 
 6. Press F12 to display the Chrome DevTools window. Make sure to select the Network tab as shown below:
 
