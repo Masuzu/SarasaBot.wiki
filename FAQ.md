@@ -48,6 +48,7 @@ Please make sure to encode your files using UTF8 as shown below (using Notepad++
 Please double check that you copied the correct Twitter credentials in the `Twitter` section of the `SarasaBot.ini` file. To do so, please refer to the [installation guide](https://github.com/Masuzu/SarasaBot/wiki/Setup-and-installation#obtaining-twitter-credentials-for-sarasa-bot). Then, make sure that you saved `SarasaBot.ini` using UTF8 (refer to the section right above ^).
 
 If you still get the same error message after switching to UTF8, consider using UTF8 encoding without BOM instead:
+
 ![image](https://user-images.githubusercontent.com/5464705/33544704-1549cc68-d8dc-11e7-9cde-df54e3a15dbe.png)
 
 ## Nothing happens after navigating to the quest menu!
