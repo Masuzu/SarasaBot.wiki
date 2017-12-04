@@ -20,7 +20,7 @@ Depending on whether your have the DevTools window docked at the bottom or on th
 
 ![](https://i.imgur.com/Es5Ks9X.png)
 
-8. When the message telling to navigate to the Quest menu is displayed, do so. This will trigger the initialization phase of Sarasa and from this point, Sarasa will take on and start punching raids for you!
+8. When the message telling to navigate to the Quest menu is displayed, do so. This will trigger the initialization phase of Sarasa and from this point, Sarasa will take on and start punching raids for you! Please refer to [this page](https://github.com/Masuzu/SarasaBot/wiki/Lua-scripts) if you would like to customize further the combat behaviour of Sarasa.
 
 May lady luck be with you!
 
