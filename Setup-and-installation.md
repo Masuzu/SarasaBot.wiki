@@ -8,6 +8,7 @@
 
 - A Twitter account (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account)
 - Chrome browser version of the game: http://game.granbluefantasy.jp
+- Chomium v67.0.3366.0 or a more recent version. Please note that some Chrome versions are [not compatible](https://github.com/Masuzu/ZooeyBot/issues/625). You can download specific Chromium versions [here](https://chromium.woolyss.com/download/). Some older versions may also be compatible. Version 67.0.3366.0 is guaranteed to be compatible.
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
 - Make sure to set your browser zoom to 100% and your Windows scaling to 100% as well ([Windows 7](https://imgur.com/OrxMvL0), [Windows 10](http://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)).
 - A screen resolution with a height greater than 800 pixels is highly recommended to avoid having some buttons in the footer menu (such as "My Page") overlapping other buttons.
