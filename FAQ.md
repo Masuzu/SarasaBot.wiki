@@ -22,7 +22,7 @@
 
 [Sarasa is stuck at the party selection screen (low screen resolution)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
-[Sarasa fails to click on the OK button at the party selection screen (small screen resolutions))(https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-fails-to-click-on-the-ok-button-at-the-party-selection-screen-small-screen-resolution)
+[Sarasa fails to click on the OK button at the party selection screen (small screen resolutions)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-fails-to-click-on-the-ok-button-at-the-party-selection-screen-small-screen-resolution)
 
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
