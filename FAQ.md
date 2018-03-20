@@ -16,6 +16,8 @@
 
 [How to make Sarasa use skills and summons during combat?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-to-make-sarasa-use-skills-and-summons-during-combat)
 
+[Sarasa can't use skills due to the skill description popup!]()
+
 [Sarasa is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
 [I am getting a lot of "No response received after an abnormally long time" messages](https://github.com/Masuzu/SarasaBot/wiki/FAQ#i-am-getting-a-lot-of-no-response-received-after-an-abnormally-long-time-messages)
@@ -75,6 +77,10 @@ By default, skill and summon usage is disabled. To enable it, edit the configura
 If you script contains a syntax error, Sarasa will display an error message with the line in the script and the reason for the error.
 
 Please read the [scripting guide](https://github.com/Masuzu/SarasaBot/wiki/Lua-scripts) for more details.
+
+## Sarasa can't use skills due to the skill description popup!
+
+Please toggle off the skill description menu as mentioned [here](https://github.com/Masuzu/ZooeyBot/issues/672).
 
 ## Sarasa is not using skills or summons but my Lua scripts are valid! (Viramate user)
 
