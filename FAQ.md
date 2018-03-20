@@ -89,6 +89,10 @@ Please increase the values for the delays following an attack and/or ability use
 
 Please refer to the working solution suggested [here](https://github.com/Masuzu/ZooeyBot/issues/117).
 
+## Sarasa fails to click on the OK button at the party selection screen (small screen resolution)
+
+In order to solve this issue, an option is to toggle to Chrome full screen mode before navigating to the quest menu, as mentioned [here](https://github.com/Masuzu/SarasaBot/issues/101).
+
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
 By design from Google, the only way to know whether a Chrome extension is used is to know its ID. As stated above, Chrome Web Store extensions have a fixed ID from the first day they are released on the store. Sarasa is not available on the Chrome Web Store and is installed by loading it manually. Therefore, having a floating ID different for each user and which can be changed [at any time](https://github.com/Masuzu/SarasaBot/wiki/Regenerating-your-Sarasa-extension-ID) makes it untrackable.
