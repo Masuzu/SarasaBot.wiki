@@ -16,7 +16,7 @@
 
 [How to make Sarasa use skills and summons during combat?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-to-make-sarasa-use-skills-and-summons-during-combat)
 
-[Sarasa can't use skills due to the skill description popup!]()
+[Sarasa can't use skills due to the skill description popup!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-cant-use-skills-due-to-the-skill-description-popup)
 
 [Sarasa is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
