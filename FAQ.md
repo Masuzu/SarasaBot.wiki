@@ -24,8 +24,6 @@
 
 [Sarasa is stuck at the party selection screen (low screen resolution)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
-[Sarasa fails to click on the OK button at the party selection screen (small screen resolutions)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-fails-to-click-on-the-ok-button-at-the-party-selection-screen-small-screen-resolution)
-
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
 [Why tampering with frame per seconds and other similar hacks can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-tampering-with-frame-per-seconds-and-other-similar-hacks-can-be-easily-detected)
@@ -95,11 +93,7 @@ Please increase the values for the delays following an attack and/or ability use
 
 ##  Sarasa is getting stuck at the summon selection page (low screen resolution scenario)
 
-Please refer to the working solution suggested [here](https://github.com/Masuzu/ZooeyBot/issues/117).
-
-## Sarasa fails to click on the OK button at the party selection screen (small screen resolutions)
-
-In order to solve this issue, an option is to toggle to Chrome full screen mode before navigating to the quest menu, as mentioned [here](https://github.com/Masuzu/SarasaBot/issues/101).
+Please refer to the working solution suggested [here](https://github.com/Masuzu/ZooeyBot/issues/117). Another more convenient option is to toggle to Chrome full screen mode before navigating to the quest menu, as mentioned [here](https://github.com/Masuzu/SarasaBot/issues/101).
 
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
