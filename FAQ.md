@@ -8,6 +8,8 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [How can I configure Sarasa?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-can-i-configure-sarasa)
 
+[No active window with Granblue Fantasy was found!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#no-active-window-with-grandblue-fantasy-was-found)
+
 [Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#using-non-ansi-characters-in-the-configuration-file-and-lua-scripts-cause-zooey-to-crash)
 
 [Invalid Twitter credentials](https://github.com/Masuzu/SarasaBot/wiki/FAQ#invalid-twitter-credentials)
@@ -43,6 +45,10 @@ When you run Sarasa Bot, a text file `serial_number.txt` will be created in the 
 ## How can I configure Sarasa?
 
 All the user-defined configuration parameters of Sarasa can be found in the configuration file `SarasaBot.ini`. All you need is a text editor to open and edit this file.
+
+## No active window with Grandblue Fantasy was found!
+
+Check that the `language` setting under the `General` section of the configuration file `SarasaBot.ini` matches the in-game settings you use.
 
 ## Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!
 
