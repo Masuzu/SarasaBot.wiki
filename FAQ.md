@@ -28,6 +28,8 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [Sarasa is stuck at the party selection screen (low screen resolution)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
+[Paused in debugger](https://github.com/Masuzu/SarasaBot/issues/138)
+
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
 [Why tampering with frame per seconds and other similar hacks can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-tampering-with-frame-per-seconds-and-other-similar-hacks-can-be-easily-detected)
@@ -105,7 +107,7 @@ Please refer to the working solution suggested [here](https://github.com/Masuzu/
 
 ## Paused in debugger
 
-Please refer to [this](https://github.com/Masuzu/SarasaBot/issues/138) issue for more details of how to stop receiving this Chrome Devtools error message.
+Please refer to [this](https://github.com/Masuzu/SarasaBot/issues/138) issue for more details on how to stop receiving this Chrome Devtools error message.
 
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
