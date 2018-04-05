@@ -28,7 +28,7 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [Sarasa is stuck at the party selection screen (low screen resolution)](https://github.com/Masuzu/SarasaBot/wiki/FAQ#sarasa-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
-[Paused in debugger](https://github.com/Masuzu/SarasaBot/issues/138)
+[Paused in debugger](https://github.com/Masuzu/SarasaBot/wiki/FAQ#paused-in-debugger)
 
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
