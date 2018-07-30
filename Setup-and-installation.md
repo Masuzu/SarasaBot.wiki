@@ -6,7 +6,7 @@
 
 # Prerequisites
 
-- A Twitter account (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account)
+- A Twitter *developer account* (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account). Please refer to https://github.com/Masuzu/SarasaBot/issues/199 for more details about requesting a Twitter developer account.
 - Chrome browser version of the game: http://game.granbluefantasy.jp
 - Chomium v67.0.3366.0 or a more recent version. Please note that some Chrome versions are [not compatible](https://github.com/Masuzu/ZooeyBot/issues/625). You can download specific Chromium versions [here](https://chromium.woolyss.com/download/). Some older versions may also be compatible. Version 67.0.3366.0 is guaranteed to be compatible.
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
@@ -35,7 +35,7 @@ For people worried about the use of Chrome extensions, please [read this](https:
 
 Sarasa Bot uses these credentials to track raids in real time.
 
-To obtain yours, log in your Twitter account and navigate to https://apps.twitter.com/app/new to create a new Twitter app. Your newly created Twitter app will appear on the dashboard at https://apps.twitter.com/
+As of July 2018, a Twitter developer account is required to be able to continue with this step. Please refer to https://github.com/Masuzu/SarasaBot/issues/199 for more details about requesting a Twitter developer account. Once you obtain Twitter developer access, to get Twitter credentials for Sarasa Bot, log in your Twitter account and navigate to https://apps.twitter.com/app/new to create a new Twitter app. Your newly created Twitter app will appear on the dashboard at https://apps.twitter.com/
 Select it and click on the `Keys and Access Tokens` tab. You should see something similar to this:
 ![](https://i.imgur.com/KZD8DxT.png)
 
