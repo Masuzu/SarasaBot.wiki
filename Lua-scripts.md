@@ -29,7 +29,7 @@ You can load it from your main script by using the following syntax:
 local shiva = require("Script.shiva")
 shiva.DoActions(turn, battle)
 ```
-where DoActions is a method defined in the script `shiva.lua`.
+where DoActions is the same method defined in the script `shiva.lua`.
 
 You can then combine it using the enemy name, for instance:
 ```
