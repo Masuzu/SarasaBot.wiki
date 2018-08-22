@@ -12,6 +12,8 @@ Sarasa adds another special command `TerminateBattle()` which ends any subsequen
 - look for another raid to join (if there are less than 3 ongoing battles)
 - check whether some battles ended and collect the loot otherwise
 
+In a similar fashion, the special command `TerminateBattleAfterAttack()` will make Sarasa look for other raids to join after performing an attack. Contrary to `TerminateBattle()`, it will not end the other actions scripted before the call to `TerminateBattleAfterAttack()`.
+
 ## Loading different scripts depending on the current raid
 
 Assuming that `shiva.lua` is a script located in the `Scripts` folder defined as following:
