@@ -17,7 +17,7 @@ Sarasa adds another special command `TerminateBattle()` which ends any subsequen
 Assuming that `shiva.lua` is a script located in the `Scripts` folder defined as following:
 ```
 local shiva_module = {}
-function shiva_module.DoAction(turn, battle)
+function shiva_module.DoActions(turn, battle)
   -- Do something meaningful
 end
 
