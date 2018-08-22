@@ -11,3 +11,35 @@ If you are already familiar with Zooey bot, the set of Lua script commands avail
 Sarasa adds another special command `TerminateBattle()` which ends any subsequent action in the currently joined raid and forces Sarasa to:
 - look for another raid to join (if there are less than 3 ongoing battles)
 - check whether some battles ended and collect the loot otherwise
+
+## Loading different scripts depending on the current raid
+
+Assuming that `shiva.lua` is a script located in the `Scripts` folder defined as following:
+```
+local shiva_module = {}
+function shiva_module.DoAction(turn, battle)
+  -- Do something meaningful
+end
+
+return shiva_module
+```
+You can load it from your main script by using the following syntax:
+```
+-- Make sure to ommit the .lua extension!
+local shiva = require("Script.shiva")
+shiva.DoActions(turn, battle)
+```
+where DoActions is a method defined in the script `shiva.lua`.
+
+You can then combine it using the enemy name, for instance:
+```
+if enemy_1.name == "XXX" then
+  local XXX = require("XXX.lua")
+  XXX.DoActions(turn, battle)
+else if enemy_1.name == "YYY" then
+  local YYY = require("YYY .lua")
+  YYY .DoActions(turn, battle)
+  end
+end
+```
+If you have issues with the script loading part, you can simply copy and paste the contents of your script for a given raid in the corresponding `if enemy_1.name == ...` block. Please note that enemy names are localized: make sure you use the English or Japanese name depending on your language settings.
