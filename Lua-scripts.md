@@ -25,7 +25,7 @@ return shiva_module
 ```
 You can load it from your main script by using the following syntax:
 ```
--- Make sure to ommit the .lua extension and to use dots (.) and not slashes (/ or \)!
+-- Make sure to omit the .lua extension and to use dots (.) and not slashes (/ or \)!
 local shiva = require("Script.shiva")
 shiva.DoActions(turn, battle)
 ```
