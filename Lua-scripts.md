@@ -34,11 +34,11 @@ where DoActions is the same method defined in the script `shiva.lua`.
 You can then combine it using the enemy name, for instance:
 ```
 if enemy_1.name == "XXX" then
-  local XXX = require("XXX.lua")
+  local XXX = require("Scripts.XXX")
   XXX.DoActions(turn, battle)
 else if enemy_1.name == "YYY" then
-  local YYY = require("YYY .lua")
-  YYY .DoActions(turn, battle)
+  local YYY = require("Scripts.YYY")
+  YYY.DoActions(turn, battle)
   end
 end
 ```
