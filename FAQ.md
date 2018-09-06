@@ -6,6 +6,8 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [I get an unregistered user error message!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#i-get-an-unregistered-user-error-message)
 
+[Failed to detect the Twitter side menu](https://github.com/Masuzu/SarasaBot/wiki/FAQ#failed-to-detect-the-twitter-side-menu)
+
 [How can I configure Sarasa?](https://github.com/Masuzu/SarasaBot/wiki/FAQ#how-can-i-configure-sarasa)
 
 [No active window with Granblue Fantasy was found!](https://github.com/Masuzu/SarasaBot/wiki/FAQ#no-active-window-with-grandblue-fantasy-was-found)
