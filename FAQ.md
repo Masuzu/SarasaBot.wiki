@@ -44,6 +44,12 @@ Sarasa will stop automatically after `TimeLimitInSeconds` milliseconds are elaps
 
 When you run Sarasa Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/SarasaBot/en/Manage). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
 
+## Failed to detect the Twitter side menu
+
+During the calibration phase, you may encounter this error: ![](https://i.imgur.com/WIaxNhJ.png)
+
+Simply refresh your page to complete the calibration phase.
+
 ## How can I configure Sarasa?
 
 All the user-defined configuration parameters of Sarasa can be found in the configuration file `SarasaBot.ini`. All you need is a text editor to open and edit this file.
@@ -74,9 +80,9 @@ Refer to https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again
 
 Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and the solution proposed in the end (modification of the Chrome search bar autocompletion settings).
 
-## I do not want Zooey to skip animations!
+## I do not want Sarasa to skip animations!
 
-Simply edit the configuration file `ZooeyBot.ini` and set the configuration parameter `SkipAnimationsOnLastBattle` to false.
+Simply edit the configuration file `SarasaBot.ini` and set the configuration parameter `ReloadPageOnLastBattle` to false.
 
 ## How to make Sarasa use skills and summons during combat?
 
