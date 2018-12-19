@@ -14,7 +14,7 @@
 - A screen resolution with a height greater than 800 pixels is highly recommended to avoid having some buttons in the footer menu (such as "My Page") overlapping other buttons.
 - Use _Medium Window size_ for your in-game settings, which can be configured on [this page](http://game.granbluefantasy.jp/#setting/pc)
 
-After making sure that you satisfied the prerequisites, you will need to register a new account on the [download website](https://poker-bot.azurewebsites.net/SarasaBot/en/Home). This will grant you access to the [Sarasa Bot management page](https://poker-bot.azurewebsites.net/SarasaBot/en/Manage), where you can get a new licence as well as the download link. Use the serial number generator provided on that same page (direct download [here](https://poker-bot.azurewebsites.net/en/Account/GBFPokerBotSerialNumberGenerator)) to obtain a serial number for your computer.
+After making sure that you satisfied the prerequisites, you will need to register a new account on the [download website](https://gbtools.azurewebsites.net/SarasaBot/en/Home). This will grant you access to the [Sarasa Bot management page](https://gbtools.azurewebsites.net/SarasaBot/en/Manage), where you can get a new licence as well as the download link. Use the serial number generator provided on that same page (direct download [here](https://gbtools.azurewebsites.net/en/Account/GBFPokerBotSerialNumberGenerator)) to obtain a serial number for your computer.
 
 *Please note that using a full-screen Chrome window is not supported.*
 
