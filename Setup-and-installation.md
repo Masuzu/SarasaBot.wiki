@@ -18,7 +18,7 @@ After making sure that you satisfied the prerequisites, you will need to registe
 
 *Please note that using a full-screen Chrome window is not supported.*
 
-**Extract** the downloaded file and proceed as described below.
+Download the _Sarasa Bot ZIP archive_ from the [Sarasa Bot management page](https://gbtools.azurewebsites.net/SarasaBot/en/Manage) the SatasaBot, **extract** the downloaded file and proceed as described below.
 
 # Installation
 
