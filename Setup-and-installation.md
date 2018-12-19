@@ -16,9 +16,8 @@
 
 After making sure that you satisfied the prerequisites, you will need to register a new account on the [download website](https://gbtools.azurewebsites.net/SarasaBot/en/Home). This will grant you access to the [Sarasa Bot management page](https://gbtools.azurewebsites.net/SarasaBot/en/Manage), where you can get a new licence as well as the download link. Use the serial number generator provided on that same page (direct download [here](https://gbtools.azurewebsites.net/en/Account/GBFPokerBotSerialNumberGenerator)) to obtain a serial number for your computer.
 
-*Please note that using a full-screen Chrome window is not supported.*
+Download the _Sarasa Bot ZIP archive_ from the [Sarasa Bot management page](https://gbtools.azurewebsites.net/SarasaBot/en/Manage), **extract** the downloaded file and proceed as described below.
 
-Download the _Sarasa Bot ZIP archive_ from the [Sarasa Bot management page](https://gbtools.azurewebsites.net/SarasaBot/en/Manage) the SatasaBot, **extract** the downloaded file and proceed as described below.
 
 # Installation
 
