@@ -16,7 +16,7 @@ In a similar fashion, the special command `TerminateBattleAfterAttack()` will ma
 
 ## Other specific commands to Sarasa Bot
 
-Other players in the raids you join may perform attacks when you are not. However, the commands `enemy_1.hp` and `enemy_1.hp_percentage` will always return the same values until you perform yourself an action (casting an ability, using a summon or attacking). To workaround this limitation, the commands  `enemy_1.GetHp()` and `enemy_1.GetHpPercentage()` allows to obtain the actual current HP of an enemy. (change `enemy_1` to `enemy_2` or `enemy_3` depending on the target you are focusing on!)
+Other players in the raids you join may perform attacks when you are not. However, the commands `enemy_1.hp` and `enemy_1.hp_percentage` will always return the same values until you perform yourself an action (casting an ability, using a summon or attacking). To workaround this limitation, the commands  `enemy_1.GetHp()` and `enemy_1.GetHpPercentage()` allows to obtain the actual current HP of an enemy. (Change `enemy_1` to `enemy_2` or `enemy_3` depending on the target you are focusing on!)
 
 ## Loading different scripts depending on the current raid
 
