@@ -16,7 +16,7 @@ Enabled=true
 RaidBattlePointCost=2 
 ```
 
-Start `Sarasa.exe` and navigate to the co-op raid lobby. If you are the first player to host the raid, make sure to wait for the room to be filled before starting! Once you selected your support summon and are ready to start, start the Sarasa Bot extension, as described in the [Getting started guide](https://github.com/Masuzu/SarasaBot/wiki/Getting-started), section 7.
+Start `Sarasa.exe` and navigate to the co-op raid lobby. If you are the first player to host the raid, make sure to wait for the room to be filled before starting! Once you selected your support summon and are ready to start, start the Sarasa Bot extension, as described in the [Getting started guide](https://github.com/Masuzu/SarasaBot/wiki/Getting-started), section 7, and Sarasa will take over!
 
 ## Remarks
 
