@@ -6,7 +6,7 @@
 
 # Prerequisites
 
-- A Twitter *developer account* (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account). Please refer to this [post](https://github.com/Masuzu/SarasaBot/issues/199) for more details about requesting a Twitter developer account.
+- A Twitter *developer account* (any Twitter account will do, it does not need to be tied to your Granblue Fantasy account). Please refer to this [post](https://github.com/Masuzu/SarasaBot/issues/199) for more details about requesting a Twitter developer account. However, note that you do not need a Twitter *development account* to use the [Train Mode](https://github.com/Masuzu/SarasaBot/wiki/Train-Mode).
 - Chrome browser version of the game: http://game.granbluefantasy.jp
 - Chomium v67.0.3366.0 or a more recent version. Please note that some Chrome versions are [not compatible](https://github.com/Masuzu/ZooeyBot/issues/625). You can download specific Chromium versions [here](https://chromium.woolyss.com/download/). Some older versions may also be compatible. Version 67.0.3366.0 is guaranteed to be compatible.
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
