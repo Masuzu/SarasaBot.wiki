@@ -4,6 +4,8 @@ Use Sarasa bot's train mode to have Sarasa go on auto-pilot mode in co-op rooms 
 
 ![](https://i.imgur.com/bLSzzKQ.png)
 
+## Setup instructions
+
 To enable this mode, start by updating your `SarasaBot.ini` configuration file by editing the `TrainMode` section:
 
 ```
