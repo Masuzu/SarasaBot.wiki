@@ -2,8 +2,6 @@
 
 Use Sarasa bot's train mode to have Sarasa go on auto-pilot mode in co-op rooms with repeating quest settings.
 
-Note that rooms with player ready checks are not supported, but who goes into those rooms anyways? You do not need to apply for a Twitter account either to use the Sarasa's Train Mode.
-
 ![](https://i.imgur.com/bLSzzKQ.png)
 
 To enable this mode, start by updating your `SarasaBot.ini` configuration file by editing the `TrainMode` section:
@@ -17,3 +15,7 @@ RaidBattlePointCost=2
 ```
 
 Start `Sarasa.exe` and navigate to the co-op raid lobby. If you are the first player to host the raid, make sure to wait for the room to be filled before starting! Once you selected your support summon and are ready to start, start the Sarasa Bot extension, as described in the [Getting started guide](https://github.com/Masuzu/SarasaBot/wiki/Getting-started), section 7.
+
+## Remarks
+
+Rooms with player ready checks are not supported, but who goes into those rooms anyways? You do not need to apply for a Twitter account either to use the Sarasa's Train Mode.
