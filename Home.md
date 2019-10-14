@@ -54,6 +54,8 @@ Just to give you some context, this allowed players to increase the speed of the
 
 [Raid selection](https://github.com/Masuzu/SarasaBot/wiki/Raid-selection)
 
+[Train Mode, automating repeating quests](https://github.com/Masuzu/SarasaBot/wiki/Train-Mode)
+
 [Lua scripts](https://github.com/Masuzu/SarasaBot/wiki/Lua-scripts)
 
 [Regenerating your Sarasa extension ID](https://github.com/Masuzu/SarasaBot/wiki/Regenerating-your-Sarasa-extension-ID)
