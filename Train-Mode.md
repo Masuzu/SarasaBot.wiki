@@ -16,7 +16,7 @@ Enabled=true
 RaidBattlePointCost=2 
 ```
 
-Before proceding, setup or join a co-op room with repeating quest settings. Once you selected your support summon and are ready to start, launch`Sarasa.exe` and start the the Sarasa Bot extension, as described in the [Getting started guide](https://github.com/Masuzu/SarasaBot/wiki/Getting-started), section 7. Then, navigate to the [quest menu](http://game.granbluefantasy.jp/#quest) to have Sarasa complete her calibration phase. All there is left to do is navigating to the co-op raid lobby, and Sarasa will take over!
+Before proceding, **setup or join** a co-op room with repeating quest settings. Once you selected your support summon and are ready to start, launch`Sarasa.exe` and start the the Sarasa Bot extension, as described in the [Getting started guide](https://github.com/Masuzu/SarasaBot/wiki/Getting-started), section 7. Then, navigate to the **[quest menu](http://game.granbluefantasy.jp/#quest)** to help Sarasa complete her calibration phase. All there is left to do is navigating to the **co-op raid lobby**, and Sarasa will take over!
 
 Does this sound like a lot of steps? Fear not, the displayed console messages will assist you in this setup process by reminding you on which step you are.
 
